@@ -1,0 +1,12 @@
+.Lista_navegacion {
+    display: block;
+}
+/* Colores iniciales */
+.Lista_navegacion a.mapa:hover { color: blue; }
+.Lista_navegacion a.noticias { color: green; }
+.Lista_navegacion a.youtube { color: orange; }
+
+/* Efectos al pasar el mouse */
+.Lista_navegacion a.mapa:hover { color: gold;}
+.Lista_navegacion a.noticias:hover { color: maroon;}
+.Lista_navegacion a.youtube:hover { color: red;}

@@ -1,0 +1,112 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: 'Segoe UI', Arial, sans-serif;
+}
+
+body {
+    background: #0f1220;
+    color: #fff;
+}
+
+
+header {
+    text-align: center;
+    padding: 30px 20px;
+    background: linear-gradient(135deg, #5a00ff, #7b2cff);
+}
+
+header h1 {
+    font-size: 32px;
+    margin-bottom: 5px;
+}
+
+header h2 {
+    font-size: 22px;
+    font-weight: 400;
+}
+
+header p {
+    opacity: 0.9;
+}
+
+
+main {
+    display: grid;
+    grid-template-columns: 1fr 2fr;
+    min-height: 100vh;
+}
+
+
+main section:nth-child(1),
+main section:nth-child(4),
+main section:nth-child(5) {
+    background: linear-gradient(180deg, #5a00ff, #6d2bff);
+    padding: 30px;
+}
+
+
+main section:nth-child(2),
+main section:nth-child(3) {
+    background: #121735;
+    padding: 40px;
+}
+
+
+section h2 {
+    margin-bottom: 10px;
+    font-size: 22px;
+    border-bottom: 2px solid rgba(255,255,255,0.4);
+    padding-bottom: 8px;
+}
+
+
+section p {
+    line-height: 1.6;
+    opacity: 0.95;
+}
+
+
+ul {
+    list-style: none;
+    margin-top: 10px;
+}
+
+ul li {
+    margin-bottom: 10px;
+    padding-left: 15px;
+    position: relative;
+}
+
+ul li::before {
+    content: "●";
+    position: absolute;
+    left: 0;
+    color: #7b2cff;
+}
+
+
+section:last-child p {
+    line-height: 1.8;
+}
+
+
+footer {
+    text-align: center;
+    padding: 15px;
+    background: #0b0e1a;
+    font-size: 14px;
+    opacity: 0.8;
+}
+
+
+@media (max-width: 900px) {
+    main {
+        grid-template-columns: 1fr;
+    }
+
+    main section {
+        padding: 25px;
+    }
+}

@@ -1,0 +1,42 @@
+body {
+    font-family: Arial, sans-serif;
+    padding: 20px;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    max-width: 300px;
+}
+
+input[type="text"] {
+    padding: 10px;
+    margin-bottom: 15px;
+    border: 2px solid #ccc;
+    border-radius: 8px;
+    background-color: #eee8e8;
+}
+
+input[type="email"] {
+    padding: 10px;
+    margin-bottom: 15px;
+    border: 2px solid #ccc;
+    border-radius: 8px;
+    background-color: #eee8e8;
+}
+
+
+button {
+    padding: 10px;
+    border: none;
+    border-radius: 8px;
+    background-color: green; 
+    color: white;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+
+button:hover {
+    background-color: darkgreen;
+}
